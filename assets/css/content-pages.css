@@ -1,0 +1,289 @@
+.content-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 35px;
+  color: #ffffff;
+  background-color: #163a5f;
+  background-image:
+    radial-gradient(circle at 82% 15%, rgba(83, 216, 154, 0.42), transparent 24%),
+    radial-gradient(circle at 55% 120%, rgba(69, 123, 157, 0.6), transparent 38%),
+    linear-gradient(118deg, #102a43 0%, #164e63 46%, #12a66a 100%);
+}
+
+.content-banner::before,
+.content-banner::after {
+  position: absolute;
+  content: "";
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+}
+
+.content-banner::before {
+  width: 210px;
+  height: 210px;
+  right: -45px;
+  bottom: -115px;
+}
+
+.content-banner::after {
+  width: 115px;
+  height: 115px;
+  right: 92px;
+  bottom: -72px;
+}
+
+.content-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+.content-banner p,
+.section-label,
+.section-heading-center p {
+  margin: 0;
+  color: #12a66a;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.content-banner p {
+  color: #ffffff;
+}
+
+.content-banner h1 {
+  margin-top: 9px;
+  margin-bottom: 9px;
+  font-size: 35px;
+}
+
+.content-banner span {
+  display: block;
+  max-width: 760px;
+  line-height: 1.7;
+}
+
+.contact-cards,
+.commitment-grid,
+.about-numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.contact-cards article,
+.commitment-grid article {
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e3e7eb;
+}
+
+.contact-cards i,
+.commitment-grid i {
+  color: #12a66a;
+  font-size: 27px;
+}
+
+.contact-cards h2,
+.commitment-grid h3 {
+  color: #163a5f;
+  font-size: 17px;
+}
+
+.contact-cards p,
+.commitment-grid p,
+.contact-form-box > p,
+.store-note p,
+.story-section p {
+  color: #65737d;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.contact-layout,
+.story-section {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 22px;
+  margin-top: 22px;
+  margin-bottom: 55px;
+}
+
+.contact-form-box,
+.map-box,
+.story-section,
+.commitment-section {
+  padding: 22px;
+  background-color: #ffffff;
+  border: 1px solid #e3e7eb;
+}
+
+.contact-form-box h2,
+.store-note h3,
+.story-section h2,
+.section-heading-center h2 {
+  margin-top: 0;
+  color: #163a5f;
+}
+
+.contact-form-box label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 7px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.contact-form-box input,
+.contact-form-box select,
+.contact-form-box textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cfd8de;
+  font-family: inherit;
+  outline: none;
+}
+
+.contact-form-box button,
+.primary-link {
+  display: inline-block;
+  margin-top: 13px;
+  padding: 12px 18px;
+  color: #ffffff;
+  background-color: #12a66a;
+  border: 0;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.error {
+  display: block;
+  min-height: 15px;
+  margin-top: 3px;
+  color: #e63946;
+  font-size: 12px;
+}
+
+.map-placeholder,
+.story-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 300px;
+  color: #ffffff;
+  background-color: #163a5f;
+  background-image: linear-gradient(135deg, #163a5f, #457b9d);
+  text-align: center;
+}
+
+.store-map {
+  display: block;
+  width: 100%;
+  height: 300px;
+  border: 0;
+}
+
+.map-placeholder i,
+.story-visual i {
+  font-size: 58px;
+}
+
+.store-note {
+  padding-top: 15px;
+}
+
+.story-section {
+  padding: 0;
+}
+
+.story-section > div:last-child {
+  padding: 28px;
+}
+
+.story-visual {
+  min-height: 360px;
+}
+
+.story-visual strong {
+  margin-top: 10px;
+  font-size: 28px;
+}
+
+.story-visual span {
+  margin-top: 8px;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.commitment-section {
+  margin-bottom: 22px;
+}
+
+.section-heading-center {
+  text-align: center;
+}
+
+.section-heading-center h2 {
+  margin-top: 8px;
+}
+
+.commitment-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.about-numbers {
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 55px;
+}
+
+.about-numbers article {
+  padding: 20px;
+  color: #ffffff;
+  background-color: #163a5f;
+  text-align: center;
+}
+
+.about-numbers b,
+.about-numbers span {
+  display: block;
+}
+
+.about-numbers b {
+  font-size: 25px;
+}
+
+.about-numbers span {
+  margin-top: 7px;
+  font-size: 13px;
+}
+
+@media only screen and (max-width: 850px) {
+  .contact-layout,
+  .story-section {
+    grid-template-columns: 1fr;
+  }
+
+  .commitment-grid,
+  .about-numbers {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media only screen and (max-width: 560px) {
+  .contact-cards,
+  .commitment-grid,
+  .about-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .content-banner {
+    padding: 26px;
+  }
+
+  .content-banner h1 {
+    font-size: 28px;
+  }
+}

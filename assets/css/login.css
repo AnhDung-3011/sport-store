@@ -1,0 +1,169 @@
+.account-page {
+  padding-bottom: 55px;
+}
+
+.account-intro {
+  padding: 32px;
+  color: #ffffff;
+  background-color: #163a5f;
+  background-image: linear-gradient(110deg, #163a5f, #12a66a);
+}
+
+.account-intro p {
+  margin: 0;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.account-intro h1 {
+  margin-top: 9px;
+  margin-bottom: 8px;
+  font-size: 34px;
+}
+
+.account-intro span {
+  display: block;
+  max-width: 700px;
+  line-height: 1.7;
+}
+
+.account-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin-top: 22px;
+}
+
+.single-form {
+  display: block;
+  max-width: 570px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.form-card {
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e3e7eb;
+}
+
+.form-card h2 {
+  margin-top: 0;
+  margin-bottom: 7px;
+  color: #163a5f;
+  font-size: 22px;
+}
+
+.form-card > p {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: #74828e;
+  font-size: 14px;
+}
+
+.form-card label {
+  display: block;
+  margin-top: 13px;
+  margin-bottom: 7px;
+  color: #253238;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.form-card input[type="text"],
+.form-card input[type="email"],
+.form-card input[type="password"] {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cfd8de;
+  border-radius: 3px;
+  outline: none;
+}
+
+.form-card input:focus {
+  border-color: #12a66a;
+}
+
+.form-card .input-error {
+  border-color: #e63946 !important;
+}
+
+.error {
+  display: block;
+  min-height: 16px;
+  margin-top: 4px;
+  color: #e63946;
+  font-size: 12px;
+}
+
+.form-card .remember {
+  font-weight: normal;
+}
+
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.login-options a,
+.switch-account a {
+  color: #12a66a;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.switch-account {
+  display: flex;
+  gap: 7px;
+  justify-content: center;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #e3e7eb;
+  color: #74828e;
+  font-size: 14px;
+}
+
+.simple-account-page {
+  max-width: 560px;
+  padding-top: 60px;
+}
+
+.simple-account-page h1 {
+  margin-bottom: 7px;
+  color: #163a5f;
+}
+
+.remember input {
+  margin-right: 5px;
+}
+
+.form-card button {
+  width: 100%;
+  margin-top: 14px;
+  padding: 12px;
+  color: #ffffff;
+  background-color: #12a66a;
+  border: 0;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-card button:hover {
+  background-color: #0c8755;
+}
+
+@media only screen and (max-width: 760px) {
+  .account-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .account-intro {
+    padding: 25px;
+  }
+
+  .account-intro h1 {
+    font-size: 28px;
+  }
+}

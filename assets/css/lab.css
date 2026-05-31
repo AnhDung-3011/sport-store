@@ -1,0 +1,91 @@
+.lab-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 34px;
+  color: #ffffff;
+  background-image:
+    radial-gradient(circle at 82% 15%, rgba(83, 216, 154, 0.42), transparent 24%),
+    radial-gradient(circle at 55% 120%, rgba(69, 123, 157, 0.6), transparent 38%),
+    linear-gradient(118deg, #102a43 0%, #164e63 46%, #12a66a 100%);
+}
+
+.lab-banner::after {
+  position: absolute;
+  right: -45px;
+  bottom: -115px;
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+  content: "";
+}
+
+.lab-banner p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.lab-banner h1 {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  font-size: 34px;
+}
+
+.lab-banner span {
+  line-height: 1.7;
+}
+
+.lab-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  padding-top: 24px;
+  padding-bottom: 55px;
+}
+
+.lab-card {
+  min-height: 210px;
+  padding: 17px;
+  background-color: #ffffff;
+  border: 1px solid #d8dee3;
+  border-radius: 6px;
+  box-shadow: 0 3px 9px rgba(16, 42, 67, 0.04);
+}
+
+.lab-card h2 {
+  min-height: 43px;
+  margin-top: 0;
+  margin-bottom: 6px;
+  color: #163a5f;
+  font-size: 18px;
+}
+
+.lab-card a {
+  display: block;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  color: #253238;
+}
+
+.lab-card a:hover {
+  color: #12a66a;
+  padding-left: 5px;
+}
+
+@media only screen and (max-width: 950px) {
+  .lab-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media only screen and (max-width: 520px) {
+  .lab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-banner {
+    padding: 25px;
+  }
+}

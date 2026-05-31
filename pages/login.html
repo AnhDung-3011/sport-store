@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport Store - Đăng nhập và đăng ký</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+    <link rel="stylesheet" href="../assets/css/shop.css">
+    <link rel="stylesheet" href="../assets/css/login.css">
+    <link rel="stylesheet" href="../assets/css/notification.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-top">
+        <a class="logo" href="../index.html">
+          <i class="fa fa-bolt" aria-hidden="true"></i>
+          <span>SPORT<span>STORE</span></span>
+        </a>
+
+        <form class="search-form" action="shop.html" method="get">
+          <input type="text" name="keyword" placeholder="Tìm kiếm giày chạy bộ, dụng cụ gym, áo thể thao...">
+          <button type="submit"><i class="fa fa-search" aria-hidden="true"></i> Tìm kiếm</button>
+        </form>
+
+        <div class="header-actions">
+          <a href="login.html"><i class="fa fa-user" aria-hidden="true"></i><span>Đăng nhập<br><b>Đăng ký</b></span></a>
+          <a class="cart" href="cart.html"><i class="fa fa-shopping-cart" aria-hidden="true"></i><span>Giỏ hàng</span><b class="cart-number">0</b></a>
+        </div>
+      </div>
+
+      <nav class="main-menu">
+        <div class="container">
+          <ul>
+            <li class="category-menu">
+              <a class="category-toggle" href="#"><i class="fa fa-bars" aria-hidden="true"></i> Danh mục sản phẩm <i class="fa fa-angle-down"></i></a>
+              <ul class="category-dropdown">
+                <li><a href="shop.html?category=shoes">Giày thể thao</a></li>
+                <li><a href="shop.html?category=clothing">Trang phục tập luyện</a></li>
+                <li><a href="shop.html?category=gym">Dụng cụ thể hình</a></li>
+                <li><a href="shop.html?category=accessories">Phụ kiện &amp; bảo hộ</a></li>
+              </ul>
+            </li>
+            <li><a href="../index.html">Trang chủ</a></li>
+            <li><a href="shop.html">Cửa hàng</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+            <li><a href="about.html">Về chúng tôi</a></li>
+            <li class="lab-menu"><a href="lab.html">Lab thực hành</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a>
+        <span>/</span>
+        <b>Tài khoản</b>
+      </div>
+
+      <section class="account-page login-page">
+        <div class="account-intro">
+          <p>TÀI KHOẢN SPORTSTORE</p>
+          <h1>Chào mừng bạn trở lại</h1>
+          <span>Đăng nhập để theo dõi đơn hàng, lưu sản phẩm yêu thích và mua sắm thuận tiện hơn.</span>
+        </div>
+
+        <div class="account-grid single-form">
+          <section class="form-card">
+            <h2>Đăng nhập</h2>
+            <p>Sử dụng email và mật khẩu của bạn.</p>
+            <form name="loginForm" onsubmit="return validateLogin()">
+              <label for="login-email">Email</label>
+              <input id="login-email" name="email" type="email" placeholder="Nhập địa chỉ email">
+              <small class="error" id="login-email-error"></small>
+
+              <label for="login-password">Mật khẩu</label>
+              <input id="login-password" name="password" type="password" placeholder="Nhập mật khẩu">
+              <small class="error" id="login-password-error"></small>
+
+              <div class="login-options">
+                <label class="remember"><input type="checkbox" name="remember"> Ghi nhớ đăng nhập</label>
+                <a href="forgot-password.html">Quên mật khẩu?</a>
+              </div>
+              <button type="submit">Đăng nhập</button>
+            </form>
+            <div class="switch-account">
+              <span>Bạn chưa có tài khoản?</span>
+              <a href="register.html">Đăng ký ngay</a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <section><h3>SPORTSTORE</h3><p>Cửa hàng đồ và phụ kiện thể thao dành cho lối sống năng động.</p><p><i class="fa fa-map-marker"></i> 549 Tạ Quang Bửu - Phường Chánh Hưng, TP. Hồ Chí Minh</p></section>
+        <section><h3>Chính sách mua hàng</h3><ul><li><a href="#">Hướng dẫn đặt hàng</a></li><li><a href="#">Chính sách đổi trả</a></li><li><a href="#">Chính sách giao hàng</a></li></ul></section>
+        <section><h3>Thông tin</h3><ul><li><a href="about.html">Về chúng tôi</a></li><li><a href="contact.html">Liên hệ hỗ trợ</a></li><li><a href="#">Chính sách bảo mật</a></li></ul></section>
+        <section><h3>Kết nối với chúng tôi</h3><p class="social"><a href="#"><i class="fa fa-facebook"></i></a> <a href="#"><i class="fa fa-youtube-play"></i></a></p><p>Hotline: <b>0123 456 789</b></p></section>
+      </div>
+    </footer>
+
+    <script src="../assets/js/notification.js"></script>
+    <script src="../assets/js/cart.js"></script>
+    <script src="../assets/js/category-menu.js"></script>
+    <script src="../assets/js/login.js"></script>
+  </body>
+</html>

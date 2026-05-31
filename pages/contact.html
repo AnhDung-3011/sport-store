@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport Store - Liên hệ</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+    <link rel="stylesheet" href="../assets/css/shop.css">
+    <link rel="stylesheet" href="../assets/css/content-pages.css?v=2">
+    <link rel="stylesheet" href="../assets/css/notification.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-top">
+        <a class="logo" href="../index.html"><i class="fa fa-bolt"></i><span>SPORT<span>STORE</span></span></a>
+        <form class="search-form" action="shop.html" method="get">
+          <input type="text" name="keyword" placeholder="Tìm kiếm giày chạy bộ, dụng cụ gym, áo thể thao...">
+          <button type="submit"><i class="fa fa-search"></i> Tìm kiếm</button>
+        </form>
+        <div class="header-actions">
+          <a href="login.html"><i class="fa fa-user"></i><span>Đăng nhập<br><b>Đăng ký</b></span></a>
+          <a class="cart" href="cart.html"><i class="fa fa-shopping-cart"></i><span>Giỏ hàng</span><b class="cart-number">0</b></a>
+        </div>
+      </div>
+      <nav class="main-menu">
+        <div class="container">
+          <ul>
+            <li class="category-menu">
+              <a class="category-toggle" href="#"><i class="fa fa-bars"></i> Danh mục sản phẩm <i class="fa fa-angle-down"></i></a>
+              <ul class="category-dropdown">
+                <li><a href="shop.html?category=shoes">Giày thể thao</a></li>
+                <li><a href="shop.html?category=clothing">Trang phục tập luyện</a></li>
+                <li><a href="shop.html?category=gym">Dụng cụ thể hình</a></li>
+                <li><a href="shop.html?category=accessories">Phụ kiện &amp; bảo hộ</a></li>
+              </ul>
+            </li>
+            <li><a href="../index.html">Trang chủ</a></li>
+            <li><a href="shop.html">Cửa hàng</a></li>
+            <li class="active"><a href="contact.html">Liên hệ</a></li>
+            <li><a href="about.html">Về chúng tôi</a></li>
+            <li class="lab-menu"><a href="lab.html">Lab thực hành</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="breadcrumb"><a href="../index.html">Trang chủ</a><span>/</span><b>Liên hệ</b></div>
+
+      <section class="content-banner">
+        <p>HỖ TRỢ KHÁCH HÀNG</p>
+        <h1>Liên hệ với Sport Store</h1>
+        <span>Chúng tôi luôn sẵn sàng hỗ trợ bạn lựa chọn sản phẩm và giải đáp các vấn đề liên quan đến đơn hàng.</span>
+      </section>
+
+      <section class="contact-cards">
+        <article><i class="fa fa-map-marker"></i><h2>Địa chỉ cửa hàng</h2><p>549 Tạ Quang Bửu - Phường Chánh Hưng, TP. Hồ Chí Minh</p></article>
+        <article><i class="fa fa-phone"></i><h2>Hotline tư vấn</h2><p>0123 456 789<br>Thứ 2 - Chủ nhật: 8:00 - 21:00</p></article>
+        <article><i class="fa fa-envelope"></i><h2>Email hỗ trợ</h2><p>support@sportstore.vn<br>Phản hồi trong vòng 24 giờ</p></article>
+      </section>
+
+      <section class="contact-layout">
+        <div class="contact-form-box">
+          <h2>Gửi yêu cầu hỗ trợ</h2>
+          <p>Điền thông tin bên dưới, chúng tôi sẽ liên hệ lại với bạn.</p>
+          <form name="contactForm" onsubmit="return validateContact()">
+            <label for="contact-name">Họ và tên</label>
+            <input id="contact-name" type="text" placeholder="Nhập họ và tên">
+            <small class="error" id="contact-name-error"></small>
+
+            <label for="contact-email">Email</label>
+            <input id="contact-email" type="email" placeholder="Nhập địa chỉ email">
+            <small class="error" id="contact-email-error"></small>
+
+            <label for="contact-topic">Chủ đề hỗ trợ</label>
+            <select id="contact-topic">
+              <option value="">-- Chọn chủ đề --</option>
+              <option value="product">Tư vấn sản phẩm</option>
+              <option value="order">Kiểm tra đơn hàng</option>
+              <option value="return">Đổi trả sản phẩm</option>
+              <option value="other">Vấn đề khác</option>
+            </select>
+            <small class="error" id="contact-topic-error"></small>
+
+            <label for="contact-message">Nội dung</label>
+            <textarea id="contact-message" rows="5" placeholder="Nhập nội dung cần hỗ trợ"></textarea>
+            <small class="error" id="contact-message-error"></small>
+
+            <button type="submit">Gửi yêu cầu</button>
+          </form>
+        </div>
+
+        <div class="map-box">
+          <iframe
+            class="store-map"
+            title="Bản đồ Sport Store"
+            src="https://www.google.com/maps?q=549+T%E1%BA%A1+Quang+B%E1%BB%ADu,+Ph%C6%B0%E1%BB%9Dng+Ch%C3%A1nh+H%C6%B0ng,+TP.+H%E1%BB%93+Ch%C3%AD+Minh&amp;output=embed"
+            loading="lazy">
+          </iframe>
+          <div class="store-note">
+            <h3>Ghé thăm cửa hàng</h3>
+            <p><i class="fa fa-map-marker"></i> 549 Tạ Quang Bửu - Phường Chánh Hưng, TP. Hồ Chí Minh</p>
+            <p>Bạn có thể đến trực tiếp để xem sản phẩm, thử size và nhận tư vấn từ nhân viên.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <section><h3>SPORTSTORE</h3><p>Cửa hàng đồ và phụ kiện thể thao dành cho lối sống năng động.</p><p><i class="fa fa-map-marker"></i> 549 Tạ Quang Bửu - Phường Chánh Hưng, TP. Hồ Chí Minh</p></section>
+        <section><h3>Chính sách mua hàng</h3><ul><li><a href="#">Hướng dẫn đặt hàng</a></li><li><a href="#">Chính sách đổi trả</a></li><li><a href="#">Chính sách giao hàng</a></li></ul></section>
+        <section><h3>Thông tin</h3><ul><li><a href="about.html">Về chúng tôi</a></li><li><a href="contact.html">Liên hệ hỗ trợ</a></li><li><a href="#">Chính sách bảo mật</a></li></ul></section>
+        <section><h3>Kết nối với chúng tôi</h3><p class="social"><a href="#"><i class="fa fa-facebook"></i></a> <a href="#"><i class="fa fa-youtube-play"></i></a></p><p>Hotline: <b>0123 456 789</b></p></section>
+      </div>
+    </footer>
+
+    <script src="../assets/js/notification.js"></script>
+    <script src="../assets/js/cart.js"></script>
+    <script src="../assets/js/category-menu.js"></script>
+    <script src="../assets/js/contact.js"></script>
+  </body>
+</html>

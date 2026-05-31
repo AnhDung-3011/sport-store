@@ -1,0 +1,75 @@
+.notification {
+  position: fixed;
+  z-index: 20;
+  top: 22px;
+  right: 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 360px;
+  max-width: calc(100% - 32px);
+  padding: 15px;
+  color: #253238;
+  background-color: #ffffff;
+  border-left: 5px solid #12a66a;
+  border-radius: 4px;
+  box-shadow: 0 5px 18px rgba(16, 42, 67, 0.2);
+}
+
+.notification.success {
+  border-left-color: #12a66a;
+}
+
+.notification.warning {
+  border-left-color: #f4a261;
+}
+
+.notification.error {
+  border-left-color: #e63946;
+}
+
+.notification i {
+  margin-top: 2px;
+  color: #12a66a;
+  font-size: 21px;
+}
+
+.notification.warning i {
+  color: #f4a261;
+}
+
+.notification.error i {
+  color: #e63946;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification strong,
+.notification span {
+  display: block;
+}
+
+.notification span {
+  margin-top: 4px;
+  color: #65737d;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.notification button {
+  padding: 0;
+  color: #8b979f;
+  background-color: transparent;
+  border: 0;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+@media only screen and (max-width: 480px) {
+  .notification {
+    top: 14px;
+    right: 16px;
+  }
+}

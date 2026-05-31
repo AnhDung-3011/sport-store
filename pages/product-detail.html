@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport Store - Chi tiết sản phẩm</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+    <link rel="stylesheet" href="../assets/css/shop.css">
+    <link rel="stylesheet" href="../assets/css/product-detail.css">
+    <link rel="stylesheet" href="../assets/css/notification.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-top">
+        <a class="logo" href="../index.html">
+          <i class="fa fa-bolt" aria-hidden="true"></i>
+          <span>SPORT<span>STORE</span></span>
+        </a>
+
+        <form class="search-form" action="shop.html" method="get">
+          <input type="text" name="keyword" placeholder="Tìm kiếm giày chạy bộ, dụng cụ gym, áo thể thao...">
+          <button type="submit">
+            <i class="fa fa-search" aria-hidden="true"></i>
+            Tìm kiếm
+          </button>
+        </form>
+
+        <div class="header-actions">
+          <a href="login.html">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <span>Đăng nhập<br><b>Đăng ký</b></span>
+          </a>
+          <a class="cart" href="cart.html">
+            <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+            <span>Giỏ hàng</span>
+            <b class="cart-number">0</b>
+          </a>
+        </div>
+      </div>
+
+      <nav class="main-menu">
+        <div class="container">
+          <ul>
+            <li class="category-menu">
+              <a class="category-toggle" href="#"><i class="fa fa-bars" aria-hidden="true"></i> Danh mục sản phẩm <i class="fa fa-angle-down"></i></a>
+              <ul class="category-dropdown">
+                <li><a href="shop.html?category=shoes">Giày thể thao</a></li>
+                <li><a href="shop.html?category=clothing">Trang phục tập luyện</a></li>
+                <li><a href="shop.html?category=gym">Dụng cụ thể hình</a></li>
+                <li><a href="shop.html?category=accessories">Phụ kiện &amp; bảo hộ</a></li>
+              </ul>
+            </li>
+            <li><a href="../index.html">Trang chủ</a></li>
+            <li class="active"><a href="shop.html">Cửa hàng</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+            <li><a href="about.html">Về chúng tôi</a></li>
+            <li class="lab-menu"><a href="lab.html">Lab thực hành</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a>
+        <span>/</span>
+        <a href="shop.html">Cửa hàng</a>
+        <span>/</span>
+        <b id="breadcrumb-name">Giày chạy bộ Air Runner</b>
+      </div>
+
+      <section class="product-detail">
+        <div class="product-gallery">
+          <div class="main-product-image" id="main-product-image">
+            <span id="discount">-20%</span>
+            <img id="product-photo" class="product-photo" src="../assets/images/products/Giay_chay_bo_Air_Runner_hinh_chinh.webp" alt="Giày chạy bộ Air Runner">
+            <i id="product-icon" class="fa fa-futbol-o" aria-hidden="true"></i>
+          </div>
+          <div class="thumbnail-list">
+            <button class="thumbnail active" type="button" data-view="0"><img class="thumbnail-photo" alt=""><i class="fa fa-futbol-o" aria-hidden="true"></i></button>
+            <button class="thumbnail" type="button" data-view="1"><img class="thumbnail-photo" alt=""><i class="fa fa-futbol-o" aria-hidden="true"></i></button>
+            <button class="thumbnail" type="button" data-view="2"><img class="thumbnail-photo" alt=""><i class="fa fa-futbol-o" aria-hidden="true"></i></button>
+            <button class="thumbnail" type="button" data-view="3"><img class="thumbnail-photo" alt=""><i class="fa fa-futbol-o" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div class="product-info">
+          <p class="product-code">Mã sản phẩm: <b id="product-code">AR-2026</b></p>
+          <h1 id="product-name">Giày chạy bộ Air Runner</h1>
+          <p class="detail-rating">★★★★★ <span id="review-count">18 đánh giá</span> | <span id="sold-count">Đã bán: 126</span></p>
+          <div class="price-box">
+            <del id="old-price">1.590.000đ</del>
+            <b id="sale-price">1.290.000đ</b>
+            <span id="saving">Tiết kiệm 300.000đ</span>
+          </div>
+          <p class="short-description" id="short-description">
+            Mẫu giày chạy bộ nhẹ, thoáng khí và êm chân. Phù hợp cho việc chạy bộ hằng ngày,
+            tập luyện tại phòng gym hoặc sử dụng trong các hoạt động ngoài trời.
+          </p>
+
+          <form class="order-form" id="order-form" action="cart.html" method="get">
+            <fieldset>
+              <legend id="option-label">Chọn kích thước:</legend>
+              <div id="size-options">
+                <label><input type="radio" name="size" value="39"> <span>39</span></label>
+                <label><input type="radio" name="size" value="40"> <span>40</span></label>
+                <label><input type="radio" name="size" value="41" checked> <span>41</span></label>
+                <label><input type="radio" name="size" value="42"> <span>42</span></label>
+                <label><input type="radio" name="size" value="43"> <span>43</span></label>
+              </div>
+            </fieldset>
+
+            <div class="quantity-row">
+              <label for="quantity">Số lượng:</label>
+              <input id="quantity" type="number" name="quantity" min="1" max="10" value="1">
+            </div>
+
+            <button class="add-cart-button" type="submit">
+              <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+              Thêm vào giỏ hàng
+            </button>
+          </form>
+
+          <ul class="product-benefits">
+            <li><i class="fa fa-check-circle" aria-hidden="true"></i> Miễn phí giao hàng cho đơn từ 500.000đ</li>
+            <li><i class="fa fa-check-circle" aria-hidden="true"></i> Đổi trả sản phẩm trong vòng 7 ngày</li>
+            <li><i class="fa fa-check-circle" aria-hidden="true"></i> Cam kết sản phẩm chính hãng 100%</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="detail-content">
+        <h2>Thông tin sản phẩm</h2>
+        <div class="detail-grid">
+          <div>
+            <h3>Mô tả chi tiết</h3>
+            <p id="long-description">
+              Giày Air Runner được thiết kế dành cho người yêu thích vận động. Phần thân giày
+              sử dụng chất liệu vải lưới giúp lưu thông không khí tốt. Đế giày có độ đàn hồi,
+              hỗ trợ giảm lực tác động khi bàn chân tiếp xúc với mặt đất.
+            </p>
+            <p>
+              Thiết kế đơn giản, khỏe khoắn phù hợp khi tập luyện và sử dụng hằng ngày.
+            </p>
+          </div>
+          <div>
+            <h3>Thông số cơ bản</h3>
+            <table>
+              <tr><th>Thương hiệu</th><td id="brand">Sport Store</td></tr>
+              <tr><th>Loại sản phẩm</th><td id="product-type">Giày chạy bộ</td></tr>
+              <tr><th>Chất liệu</th><td id="material">Vải lưới, cao su</td></tr>
+              <tr><th>Màu sắc</th><td id="color">Xanh đậm</td></tr>
+              <tr><th>Kích thước</th><td id="sizes">39, 40, 41, 42, 43</td></tr>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="related-section">
+        <div class="related-heading">
+          <h2>Sản phẩm liên quan</h2>
+          <a href="shop.html">Xem tất cả</a>
+        </div>
+
+        <div class="related-grid">
+          <article class="product-card">
+            <div class="product-image basketball"><span>-16%</span><i class="fa fa-dribbble" aria-hidden="true"></i></div>
+            <h3>Giày bóng rổ Street Jump</h3>
+            <p class="rating">★★★★★ <span>(9 đánh giá)</span></p>
+            <p><del>1.890.000đ</del> <b>1.590.000đ</b></p>
+            <a class="view-detail" href="product-detail.html?id=7">Xem chi tiết</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image clothing"><span>-18%</span><i class="fa fa-star" aria-hidden="true"></i></div>
+            <h3>Áo tập gym thoáng khí</h3>
+            <p class="rating">★★★★★ <span>(15 đánh giá)</span></p>
+            <p><del>390.000đ</del> <b>319.000đ</b></p>
+            <a class="view-detail" href="product-detail.html?id=5">Xem chi tiết</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image bag"><span>-12%</span><i class="fa fa-shopping-bag" aria-hidden="true"></i></div>
+            <h3>Balo thể thao năng động</h3>
+            <p class="rating">★★★★☆ <span>(10 đánh giá)</span></p>
+            <p><del>690.000đ</del> <b>599.000đ</b></p>
+            <a class="view-detail" href="product-detail.html?id=4">Xem chi tiết</a>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image bottle"><span>-14%</span><i class="fa fa-tint" aria-hidden="true"></i></div>
+            <h3>Bình nước thể thao 750ml</h3>
+            <p class="rating">★★★★★ <span>(16 đánh giá)</span></p>
+            <p><del>220.000đ</del> <b>189.000đ</b></p>
+            <a class="view-detail" href="product-detail.html?id=8">Xem chi tiết</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <section>
+          <h3>SPORTSTORE</h3>
+          <p>Cửa hàng đồ và phụ kiện thể thao dành cho lối sống năng động.</p>
+          <p><i class="fa fa-map-marker" aria-hidden="true"></i> 549 Tạ Quang Bửu - Phường Chánh Hưng, TP. Hồ Chí Minh</p>
+        </section>
+        <section>
+          <h3>Chính sách mua hàng</h3>
+          <ul>
+            <li><a href="#">Hướng dẫn đặt hàng</a></li>
+            <li><a href="#">Chính sách đổi trả</a></li>
+            <li><a href="#">Chính sách giao hàng</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Thông tin</h3>
+          <ul>
+            <li><a href="about.html">Về chúng tôi</a></li>
+            <li><a href="contact.html">Liên hệ hỗ trợ</a></li>
+            <li><a href="#">Chính sách bảo mật</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Kết nối với chúng tôi</h3>
+          <p class="social">
+            <a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+            <a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+          </p>
+          <p>Hotline: <b>0123 456 789</b></p>
+        </section>
+      </div>
+    </footer>
+    <script src="../assets/js/notification.js"></script>
+    <script src="../assets/js/cart.js"></script>
+    <script src="../assets/js/product-detail.js?v=14"></script>
+    <script src="../assets/js/category-menu.js"></script>
+  </body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport Store - Cửa hàng</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css">
+    <link rel="stylesheet" href="../assets/css/shop.css?v=2">
+    <link rel="stylesheet" href="../assets/css/notification.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-top">
+        <a class="logo" href="../index.html">
+          <i class="fa fa-bolt" aria-hidden="true"></i>
+          <span>SPORT<span>STORE</span></span>
+        </a>
+
+        <form class="search-form" action="shop.html" method="get">
+          <input type="text" name="keyword" placeholder="Tìm kiếm giày chạy bộ, dụng cụ gym, áo thể thao...">
+          <button type="submit">
+            <i class="fa fa-search" aria-hidden="true"></i>
+            Tìm kiếm
+          </button>
+        </form>
+
+        <div class="header-actions">
+          <a href="login.html">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <span>Đăng nhập<br><b>Đăng ký</b></span>
+          </a>
+          <a class="cart" href="cart.html">
+            <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+            <span>Giỏ hàng</span>
+            <b class="cart-number">0</b>
+          </a>
+        </div>
+      </div>
+
+      <nav class="main-menu">
+        <div class="container">
+          <ul>
+            <li class="category-menu">
+              <a class="category-toggle" href="#"><i class="fa fa-bars" aria-hidden="true"></i> Danh mục sản phẩm <i class="fa fa-angle-down"></i></a>
+              <ul class="category-dropdown">
+                <li><a href="shop.html?category=shoes">Giày thể thao</a></li>
+                <li><a href="shop.html?category=clothing">Trang phục tập luyện</a></li>
+                <li><a href="shop.html?category=gym">Dụng cụ thể hình</a></li>
+                <li><a href="shop.html?category=accessories">Phụ kiện &amp; bảo hộ</a></li>
+              </ul>
+            </li>
+            <li><a href="../index.html">Trang chủ</a></li>
+            <li class="active"><a href="shop.html">Cửa hàng</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+            <li><a href="about.html">Về chúng tôi</a></li>
+            <li class="lab-menu"><a href="lab.html">Lab thực hành</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a>
+        <span>/</span>
+        <b>Cửa hàng</b>
+      </div>
+
+      <section class="shop-banner">
+        <div>
+          <p>BỘ SƯU TẬP THỂ THAO 2026</p>
+          <h1>Sẵn sàng bứt phá</h1>
+          <span>Khám phá trang phục, giày và phụ kiện phù hợp với mục tiêu tập luyện của bạn.</span>
+          <a href="#product-list">Mua ngay</a>
+        </div>
+      </section>
+
+      <div class="service-list">
+        <div><i class="fa fa-truck" aria-hidden="true"></i><span><b>Miễn phí giao hàng</b><small>Đơn hàng từ 500.000đ</small></span></div>
+        <div><i class="fa fa-refresh" aria-hidden="true"></i><span><b>Đổi trả trong 7 ngày</b><small>Hỗ trợ đổi sản phẩm</small></span></div>
+        <div><i class="fa fa-shield" aria-hidden="true"></i><span><b>Hàng chính hãng</b><small>Cam kết chất lượng 100%</small></span></div>
+        <div><i class="fa fa-phone" aria-hidden="true"></i><span><b>Tư vấn 24/7</b><small>Hotline: 0123 456 789</small></span></div>
+      </div>
+
+      <div class="shop-layout">
+        <aside class="sidebar" id="category-filter">
+          <form action="shop.html" method="get">
+            <section>
+              <h2>Danh mục sản phẩm</h2>
+              <ul class="category-list">
+                <li><a href="shop.html?category=shoes">Giày thể thao <span>+</span></a></li>
+                <li><a href="shop.html?category=clothing">Trang phục tập luyện <span>+</span></a></li>
+                <li><a href="shop.html?category=gym">Dụng cụ thể hình <span>+</span></a></li>
+                <li><a href="shop.html?category=accessories">Phụ kiện &amp; bảo hộ <span>+</span></a></li>
+              </ul>
+            </section>
+
+            <section>
+              <h2>Lọc theo môn thể thao</h2>
+              <label><input type="checkbox" name="sport" value="running"> Chạy bộ</label>
+              <label><input type="checkbox" name="sport" value="football"> Bóng đá</label>
+              <label><input type="checkbox" name="sport" value="gym"> Gym &amp; Fitness</label>
+              <label><input type="checkbox" name="sport" value="badminton"> Cầu lông</label>
+            </section>
+
+            <section>
+              <h2>Khoảng giá</h2>
+              <label><input type="radio" name="price" value="under-500"> Dưới 500.000đ</label>
+              <label><input type="radio" name="price" value="500-1000"> 500.000đ - 1 triệu</label>
+              <label><input type="radio" name="price" value="1000-2000"> 1 - 2 triệu</label>
+              <label><input type="radio" name="price" value="over-2000"> Trên 2 triệu</label>
+            </section>
+
+            <section>
+              <h2>Thương hiệu</h2>
+              <select name="brand">
+                <option value="">Tất cả thương hiệu</option>
+                <option value="nike">Nike</option>
+                <option value="adidas">Adidas</option>
+                <option value="yonex">Yonex</option>
+                <option value="sport-store">Sport Store</option>
+              </select>
+            </section>
+
+            <button class="filter-button" type="submit">Áp dụng bộ lọc</button>
+          </form>
+        </aside>
+
+        <section class="products" id="product-list">
+          <div class="product-heading">
+            <div>
+              <h2 id="shop-title">Tất cả sản phẩm</h2>
+              <p id="product-count">Hiển thị 8 sản phẩm nổi bật</p>
+            </div>
+            <select id="sort-products" name="sort">
+              <option value="popular">Sắp xếp: Nổi bật</option>
+              <option value="low-to-high">Giá: Thấp đến cao</option>
+              <option value="high-to-low">Giá: Cao đến thấp</option>
+            </select>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card" data-category="shoes" data-price="1290000" data-order="1">
+              <a href="product-detail.html?id=1">
+                <div class="product-image shoes"><span>-20%</span><img class="card-product-photo" src="../assets/images/products/Giay_chay_bo_Air_Runner_hinh_chinh.webp" alt="Giày chạy bộ Air Runner"></div>
+                <h3>Giày chạy bộ Air Runner</h3>
+              </a>
+              <p class="rating">★★★★★ <span>(18 đánh giá)</span></p>
+              <p><del>1.590.000đ</del> <b>1.290.000đ</b></p>
+              <button type="button" onclick="addToCart(1)">Thêm vào giỏ</button>
+            </article>
+
+            <article class="product-card" data-category="gym" data-price="129000" data-order="2">
+              <a href="product-detail.html?id=2">
+                <div class="product-image gym"><span>-15%</span><img class="card-product-photo" src="../assets/images/products/Ta_don_boc_cao_su_hinh_chinh.png" alt="Tạ đơn bọc cao su"></div>
+                <h3>Tạ đơn bọc cao su</h3>
+              </a>
+              <p class="rating">★★★★★ <span>(12 đánh giá)</span></p>
+              <p><del>159.000đ - 390.000đ</del> <b>129.000đ - 329.000đ</b></p>
+              <button type="button" onclick="addToCart(2)">Thêm vào giỏ</button>
+            </article>
+
+            <article class="product-card" data-category="gym" data-price="349000" data-order="3">
+              <a href="product-detail.html?id=3">
+                <div class="product-image yoga"><span>-22%</span><img class="card-product-photo" src="../assets/images/products/Tham_yoga_chong_truot_hinh_chinh.png" alt="Thảm yoga chống trượt"></div>
+                <h3>Thảm yoga chống trượt</h3>
+              </a>
+              <p class="rating">★★★★★ <span>(25 đánh giá)</span></p>
+              <p><del>450.000đ</del> <b>349.000đ</b></p>
+              <button type="button" onclick="addToCart(3)">Thêm vào giỏ</button>
+            </article>
+
+            <article class="product-card" data-category="accessories" data-price="599000" data-order="4">
+              <a href="product-detail.html?id=4">
+                <div class="product-image bag"><span>-12%</span><img class="card-product-photo" src="../assets/images/products/Balo_the_thao_nang_dong_hinh_chinh.jpg" alt="Balo thể thao năng động"></div>
+                <h3>Balo thể thao năng động</h3>
+              </a>
+              <p class="rating">★★★★☆ <span>(10 đánh giá)</span></p>
+              <p><del>690.000đ</del> <b>599.000đ</b></p>
+              <button type="button" onclick="addToCart(4)">Thêm vào giỏ</button>
+            </article>
+
+            <article class="product-card" data-category="clothing" data-price="319000" data-order="5">
+              <a href="product-detail.html?id=5">
+                <div class="product-image clothing"><span>-18%</span><img class="card-product-photo" src="../assets/images/products/Ao_tap_gym_thoang_khi_hinh_chinh.avif" alt="Áo tập gym thoáng khí"></div>
+                <h3>Áo tập gym thoáng khí</h3>
+              </a>
+              <p class="rating">★★★★★ <span>(15 đánh giá)</span></p>
+              <p><del>390.000đ</del> <b>319.000đ</b></p>
+              <button type="button" onclick="addToCart(5)">Thêm vào giỏ</button>
+            </article>
+
+            <article class="product-card" data-category="gym" data-price="189000" data-order="6">
+              <a href="product-detail.html?id=6">
+                <div class="product-image accessories"><span>-25%</span><img class="card-product-photo" src="../assets/images/products/Day-khang-luc-tap_luyen_hinh_chinh.webp" alt="Dây kháng lực tập luyện"></div>
+                <h3>Dây kháng lực tập luyện</h3>
+              </a>
+              <p class="rating">★★★★☆ <span>(20 đánh giá)</span></p>
+              <p><del>250.000đ</del> <b>189.000đ</b></p>
+              <button type="button" onclick="addToCart(6)">Thêm vào giỏ</button>
+            </article>
+
+            <article class="product-card" data-category="shoes" data-price="1590000" data-order="7">
+              <a href="product-detail.html?id=7">
+                <div class="product-image basketball"><span>-16%</span><img class="card-product-photo" src="../assets/images/products/Giay_bong_ro_street_jump_hinh_chinh.webp" alt="Giày bóng rổ Street Jump"></div>
+                <h3>Giày bóng rổ Street Jump</h3>
+              </a>
+              <p class="rating">★★★★★ <span>(9 đánh giá)</span></p>
+              <p><del>1.890.000đ</del> <b>1.590.000đ</b></p>
+              <button type="button" onclick="addToCart(7)">Thêm vào giỏ</button>
+            </article>
+
+            <article class="product-card" data-category="accessories" data-price="189000" data-order="8">
+              <a href="product-detail.html?id=8">
+                <div class="product-image bottle"><span>-14%</span><img class="card-product-photo" src="../assets/images/products/Binh_nuoc_the_thao_750ml_hinh_chinh.webp" alt="Bình nước thể thao 750ml"></div>
+                <h3>Bình nước thể thao 750ml</h3>
+              </a>
+              <p class="rating">★★★★★ <span>(16 đánh giá)</span></p>
+              <p><del>220.000đ</del> <b>189.000đ</b></p>
+              <button type="button" onclick="addToCart(8)">Thêm vào giỏ</button>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <section>
+          <h3>SPORTSTORE</h3>
+          <p>Cửa hàng đồ và phụ kiện thể thao dành cho lối sống năng động.</p>
+          <p><i class="fa fa-map-marker" aria-hidden="true"></i> 549 Tạ Quang Bửu - Phường Chánh Hưng, TP. Hồ Chí Minh</p>
+        </section>
+        <section>
+          <h3>Chính sách mua hàng</h3>
+          <ul>
+            <li><a href="#">Hướng dẫn đặt hàng</a></li>
+            <li><a href="#">Chính sách đổi trả</a></li>
+            <li><a href="#">Chính sách giao hàng</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Thông tin</h3>
+          <ul>
+            <li><a href="about.html">Về chúng tôi</a></li>
+            <li><a href="contact.html">Liên hệ hỗ trợ</a></li>
+            <li><a href="#">Chính sách bảo mật</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>Kết nối với chúng tôi</h3>
+          <p class="social">
+            <a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+            <a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+          </p>
+          <p>Hotline: <b>0123 456 789</b></p>
+        </section>
+      </div>
+    </footer>
+    <script src="../assets/js/notification.js"></script>
+    <script src="../assets/js/cart.js"></script>
+    <script src="../assets/js/category-menu.js"></script>
+    <script src="../assets/js/shop-filter.js?v=2"></script>
+  </body>
+</html>
